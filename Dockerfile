@@ -15,4 +15,4 @@ RUN apt update && \
 
 # Copy over the application code and set the command to run it
 COPY . /app
-CMD ["python", "main.py"]
+CMD ["python", "bot.py"]
